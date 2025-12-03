@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Blog</title>
+    <link rel="stylesheet" href="css/sign-up.css">
+</head>
+<body>
+    <div class="nav-container">
+        <div id="header-1">
+            <img src="Images/Robbins Technologies.jpg" alt="Logo">
+            <p>Robbins Technologies</p>
+        </div>
+
+       
+        <ul  class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact-us</a></li>
+            <li><a href="sign-up.html">Sign-Up</a></li>
+        </ul>        
+    </div>
+   <div class="contact-grid">
+        <div class="contact">
+            <h2 class="contact-header">Register With Us</h2>
+
+                       
+        </div>
+
+        <div class="sign-up">
+            <!-- <h2 class="sign-up-header"> Register with Us </h2> -->
+            <form action="submit.php" method="POST">
+                <div class="sign-up-elements">
+                    <label for="fname" style="margin-right: 10px;" >Full Name</label> <span class="gap"></span>
+                    <input type="text" name="fname" placeholder="Full Name" required>
+                </div>
+
+                <div class="sign-up-elements">
+                    <label for="email" style="margin-right: 10px;" >Email</label>  <span class="gap"></span>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="sign-up-elements">
+                    <label for="phone no" style="margin-right: 10px;" >Phone Number</label> <span class="gap"></span>
+                    <input type="tel" name="phone no" placeholder="Phone Number" required>
+                </div>
+
+
+                <div class="sign-up-elements">
+                    <label for="place of birth" style="margin-right: 10px;" >Place of Birth</label> <span class="gap"></span>
+                    <input type="text" name="place of birth" placeholder="Place" required>
+                </div>
+
+                <div class="sign-up-elements">
+                    <label for="date of birth" style="margin-right: 10px;" >Date of birth</label> <span class="gap"></span>
+                    <input type="date" name="date of birth" id="birthday">
+                </div>
+
+                <div class="sign-up-elements">
+                <label for="nationality" style="margin-right: 10px;" >Nationality</label> 
+                <select name="nationality" id="selected-countries">
+                    <option value="Nigeria">Nigeria</option>      
+                    <option value="India">India</option> 
+                    <option value="Japan">Japan</option>
+                    <option value="USA">USA</option> 
+                    <option value="China">China</option>       
+                </select>   
+                </div>
+
+                <div class="sign-up-elements">
+                    <label for="message">Make a Comment</label>
+                    <br>
+                    <textarea name="message" placeholder="Comment Here" rows="10" cols="60"></textarea>
+                </div>       
+
+
+                
+                
+                
+                <input type="submit" value="Submit" style="margin-left: 170px;">
+            </form>
+        </div>
+
+        
+
+    
+    </div>
+
+    <div class="location-container">
+        <h1> Our locations/Centers</h1>
+
+        <div class="address-container">
+            <div class="state-container">
+                <h2>Abuja</h2>
+                <p>Plot 123, Innovation Drive,<br>
+                    Central Business District,<br>
+                    Abuja, Nigeria.</p>
+                        
+            </div>
+    
+            <div class="state-container">
+                <h2>Lagos</h2>
+                <p>Suite 45, TechHub Towers,<br>
+                    Admiralty Way, Lekki Phase 1,<br>
+                    Lagos, Nigeria</p>
+                        
+            </div>
+            
+            <div class="state-container">
+                <h2>Port-Harcout</h2> 
+                <p>No. 78, Innovation Street,<br>
+                    GRA Phase 2,Port Harcourt,<br>  
+                    Rivers State,
+                    Nigeria.</p>
+                        
+            </div>
+    
+        </div>   
+     
+
+        
+    </div>
+
+
+   
+    
+</body> 
+</html>
